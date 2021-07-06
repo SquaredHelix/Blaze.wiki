@@ -15,6 +15,5 @@
 
 See:
 
-* [I am a server owner](https://github.com/SquaredHelix/Blaze/wiki/User)
-
-* [I am a developer](https://github.com/SquaredHelix/Blaze/wiki/Developer)
+* [For server owners](https://github.com/SquaredHelix/Blaze/wiki/User)
+* [For developers](https://github.com/SquaredHelix/Blaze/wiki/Developer)
