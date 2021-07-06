@@ -12,5 +12,9 @@
 ***
 
 **Whats next?**
-[I am a server owner](https://github.com/SquaredHelix/Blaze/wiki/User)
-[I am a developer](https://github.com/SquaredHelix/Blaze/wiki/Developer)
+
+See:
+
+* [I am a server owner](https://github.com/SquaredHelix/Blaze/wiki/User)
+
+* [I am a developer](https://github.com/SquaredHelix/Blaze/wiki/Developer)
