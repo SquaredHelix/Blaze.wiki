@@ -1,9 +1,9 @@
-Gettings Started
+**Gettings Started**
 * [Install](#)
 * [Usage](#)
 * [Bukkit API differences](#)
-
-Concepts
+***
+**Concepts**
 * [blaze](#)
 * [Bukkit](#)
 * [Command](#)
@@ -12,5 +12,5 @@ Concepts
 * [PersistentData](#)
 * [UserInterface](#)
 * [Animation](#)
-
-Docs
+***
+**Docs**
