@@ -13,7 +13,5 @@
 
 **Whats next?**
 
-See:
-
 * [For server owners](https://github.com/SquaredHelix/Blaze/wiki/User)
 * [For developers](https://github.com/SquaredHelix/Blaze/wiki/Developer)
