@@ -10,4 +10,4 @@ var listener = blaze.onEvent("EntitySpawnEvent", event => {
 ```
 
 You can in addition to this also pass an extra parameter if you want to register an event from another plugin like this: 
-`blaze.onEvent(commandName, function, prefix)` where prefix is the package prefix that will be used to scan for Event classes
+`blaze.onEvent(commandName, function, prefix)` where prefix is the package prefix that will be used to scan for Event classes from this plugin
