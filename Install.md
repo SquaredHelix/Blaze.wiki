@@ -13,5 +13,5 @@
 
 **What is next?**
 
-* [For server owners](https://github.com/SquaredHelix/Blaze/wiki/Server Owner)
+* [For server owners](https://github.com/SquaredHelix/Blaze/wiki/Server%20Owner)
 * [For developers](https://github.com/SquaredHelix/Blaze/wiki/Developer)
