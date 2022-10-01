@@ -1,6 +1,5 @@
 **Prerequisites**
-* [Java 16 GraalVM](https://github.com/graalvm/graalvm-ce-builds/releases/)
-* [1.17 Spigot Server](https://www.spigotmc.org/wiki/spigot-installation/)
+* [1.19 Spigot Server](https://www.spigotmc.org/wiki/spigot-installation/)
 
 ***
 
