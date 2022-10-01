@@ -1,4 +1,4 @@
-In the JavaScript context you can create this object from `blaze.onEvent(commandName, function)`
+In the JavaScript context you can create this object from `blaze.onEvent(Event, function)`
 
 This binding provides access to everything from [here](https://github.com/SquaredHelix/Blaze/blob/main/src/main/java/me/kristoffer/blaze/module/Listener.java)
 
