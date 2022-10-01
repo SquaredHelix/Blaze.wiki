@@ -5,7 +5,7 @@ This binding provides access to everything from [here](https://github.com/Square
 
 Suggested use:
 ```JS
-blaze.onEvent("EntitySpawnEvent", event => {
+blaze.onEvent(EntitySpawnEvent, event => {
 	event.getEntity().setCustomName("Hello World")
 })
 
